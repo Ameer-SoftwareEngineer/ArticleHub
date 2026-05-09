@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ArticleHub.Blazor/ArticleHub.Blazor.csproj" />
+  <Project Path="ArticleHub.Core/ArticleHub.Core.csproj" />
+  <Project Path="ArticleHub.Infrastructure/ArticleHub.Infrastructure.csproj" Id="83d176d6-83e6-4dc3-81eb-b4eb86f77714" />
+  <Project Path="ArticleHub.Shared/ArticleHub.Shared.csproj" Id="c4a844cf-aa2f-4ae8-a671-989a93f36a7f" />
+  <Project Path="ArticleHub/ArticleHub.API.csproj" />
+</Solution>

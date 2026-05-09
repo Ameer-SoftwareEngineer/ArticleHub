@@ -1,0 +1,6 @@
+@ArticleHub_HostAddress = http://localhost:5293
+
+GET {{ArticleHub_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
